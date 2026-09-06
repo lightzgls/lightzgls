@@ -1,4 +1,4 @@
-# Hey, I'm Sang 👋
+
 
 Software developer building **systems, tools, and interactive software**.
 
