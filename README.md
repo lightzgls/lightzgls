@@ -17,7 +17,3 @@ Software developer building **systems, tools, and interactive software**.
 ## Interests
 
 Real-time systems · Developer tools · Native apps · Backend · AI · Creative software
-
-## Currently exploring
-
-**Collaborative workspace, intelligent interfaces, and performance-focused software.**
